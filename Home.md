@@ -1,7 +1,7 @@
 PA Team
 =======
 
-This is a repository of useful things for [Jubilee Church Coventry's](http://jubileechurchcoventry.org/) PA Team.
+This is a repository of useful things/documentation for [Jubilee Church Coventry's](http://jubileechurchcoventry.org/) PA Team.
 
 Current resources
 -----------------
