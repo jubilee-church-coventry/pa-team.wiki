@@ -1,3 +1,5 @@
+**We lost the Mains -> Powercon cable, so at the moment the stage box is not powered via a powercon cable, but a normal UK mains plug**
+
 We aim to have our PA system running with consistent AC power throughout. We do this for a few reasons:
 
 * To reduce noise and eliminate the possibility that different parts of the system end up running on different AC phases.
