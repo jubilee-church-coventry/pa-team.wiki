@@ -7,7 +7,11 @@ For our main meeting kit we ensure this consistency by powering the 'stage box' 
 
 The main PA desk requires power, and that is provided from the 'stage box' via a standard mains cable. Each end of the cable has a colour coded powercon connector rather than a standard mains plug or socket. This is so that we can plug the cables in via a connector that fits into a standard XLR rack mount, i.e. it makes stage box _neater_.
 
-Powercon is a proprietary power connector manufactured by Neutrik [further details are available on Wikipedia](https://en.wikipedia.org/wiki/PowerCon). The key points are:
+Powercon is a proprietary power connector manufactured by Neutrik [further details are available on Wikipedia](https://en.wikipedia.org/wiki/PowerCon).
+
+![Powercon plug](https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Powercon_stecker_spannungsfuerend.jpg/180px-Powercon_stecker_spannungsfuerend.jpg)  ![Powercon socket](https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Powercon_buchse_spannungsempfangend.jpg/180px-Powercon_buchse_spannungsempfangend.jpg)
+
+ The key points for us are:
 
 * There's a blue connector for power flows out of the plug into the socket.
 * There's a white connector for power flows out of the socket into the plug.
