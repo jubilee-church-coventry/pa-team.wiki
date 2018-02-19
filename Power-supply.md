@@ -20,8 +20,41 @@ Powercon is a proprietary power connector manufactured by Neutrik [further detai
 * The version that Jubilee use is not rated for disconnection 'under load'. (This means that technically the plug/socket may break if they are disconnected while the system is powered up. See below for a fuller discussion.)
 
 
-Power loading on a Sunday morning
----------------------------------
+Connections for our PA main kit
+-------------------------------
+Roughly:
+
+```
+        Wall socket
+             +
+             |
+             |
+             |
++------------+-------------------------------------------+
+|  Stage box (blue socket)                      STAGE BOX|
+|            |                                           |
+|            +------------------------------+            |
+|            |                              |            |
+|            |                              |            |
+| Stage box (white socket)       Stage box (white socket)|               Main desk (blue socket)
++------------+------------------------------+------------+                       ^
+             |                              |                                    |
+             |                              |                                    |
+             |                              +------------------------------------+
+             v
+      4 gang extension
+
+```
+
+There are three main cables relating to power:
+
+* Mains -> Blue powercon plug - 3m cable
+* White powercon plug -> Blue powercon plug - 20m cable (strapped to an ethernet cable)
+* White powercon plug -> 4 gang UK power socket extension
+
+
+Power loading of our main kit
+-----------------------------
 
 We run our entire PA from a single 13amp socket. A 13amp socket will provide around 3kW of electricity, which is plenty for our requirements which are roughly:
 
