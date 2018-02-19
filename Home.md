@@ -7,7 +7,7 @@ Current resources
 -----------------
 
 1. [[Editing preaches]]
-2. [[Cables]]
+2. [[Power supply]]
 
 Planned resources
 -----------------
